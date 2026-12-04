@@ -17,6 +17,6 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/fraudulentcharge/vir-
 ## Notes
 
 - Floor 1 only.
-- Run the loader above and enter a key when prompted.
-- Do not share your key.
+- Run the loader above, then pick **Work.ink** or **Lootlabs** and finish the steps to get a 24-hour key.
+- Keys are device-bound; do not share your key.
 - Support: <https://discord.gg/rC7DsFceWB>
