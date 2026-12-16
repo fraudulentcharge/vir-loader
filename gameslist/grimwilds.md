@@ -6,8 +6,9 @@
 
 ## What it does
 
-- **Combat:** Auto Attack (cheapest single-target attack on the lowest-HP foe), Auto Guard, Auto Heal, Auto Buff, and Auto Potion.
-- **Run:** Auto Boon and Auto Relic by rarity, Auto Stats (+ buttons), Auto Station, Auto Turf, and Auto Encounter/path votes.
+- **Combat:** Auto Attack (lowest-HP foe; `Attack Skill` can force a class attack such as `Strike` or `ChargedStrike`, falling back to Auto when it is unusable), Auto Guard, Auto Heal, Auto Buff, and Auto Potion.
+- **Run:** Auto Boon and Auto Relic by rarity, Auto Stats (works while the inventory menu is closed; `Stat Pick` chooses the stat or `Class default`), Auto Station, Auto Turf, Auto Encounter/path votes, Auto Event (`Smart` scores the event's real outcomes, or `First`), and Auto Omen (`Best boon` / `First`).
+- **Per-class memory:** each class (Warrior, Wizard, Priest, ...) remembers its own `Stat Pick` and `Attack Skill`, and the attack list follows the current class.
 - **Utility:** Auto Skip Cutscene, Auto Return, Auto Redeem Codes (`8KLIKES`, `5KLIKES`, `RELEASE`, `12KLIKES`, `HOTFIX1`, `SMALLFIX`), and Auto Daily Reward.
-- **Status box:** live last action, HP/battle state, and click counts.
+- **Status box:** live last action, HP/battle state, event votes, and click counts.
 - Only the `Grimwilds` and `Settings` tabs are shown on this game.
