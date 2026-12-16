@@ -1,22 +1,23 @@
-# virs fear and demons script
+# vir
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/fraudulentcharge/vir-loader/main/loader.lua"))()
 ```
 
-## Features
+## Supported games
 
-- **Embers Farm** — floor 1 autofarm with auto doors, loot, heal and eat.
-- **Rolls Farm** — automatic death runs with fast retries.
-- **Auto Minigames / QTEs** — solves quick time events automatically.
-- **Auto Combat** — targets enemies and finishes fights for you.
-- **Noclip** — move through walls.
-- **ESP** — see enemies, players and items through walls.
-- **WalkSpeed** — adjustable movement speed.
+- [Fear and Demons](gameslist/fear-and-demons.md)
+- [Eldforge](gameslist/eldforge.md)
+- [Grimwilds](gameslist/grimwilds.md)
 
-## Notes
+Place IDs and per-game notes are kept in [`gameslist.md`](gameslist.md).
 
-- Floor 1 only.
-- Run the loader above, then pick **Work.ink** or **Lootlabs** and finish the steps to get a 24-hour key.
-- Keys are device-bound; do not share your key.
-- Support: <https://discord.gg/rC7DsFceWB>
+## Access
+
+1. Run the loader above.
+2. Pick **Work.ink** or **Lootlabs** and finish the steps to get a key.
+3. Paste the key and load. Re-running within 24 hours opens straight away.
+
+Keys are device-bound and each key adds 24 hours. Do not share your key.
+
+Mobile / touch is supported. Support: <https://discord.gg/rC7DsFceWB>
