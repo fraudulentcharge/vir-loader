@@ -1,18 +1,20 @@
 # Grimwilds
 
-- Place: `131265944306448` (hub), `80862109700822` (run)
-- Universe: `9926275858`
-- Roblox: <https://www.roblox.com/games/131265944306448>
+- **Hub:** `131265944306448`
+- **Run:** `80862109700822`
+- **Universe:** `9926275858`
+- [Open Grimwilds on Roblox](https://www.roblox.com/games/131265944306448)
 
-## What it does
+## Features
 
-- **Full loop (default):** Auto Play (run end `PlayAgain`; lobby Play -> continue saved run or Go alone), Auto Ready at camp, Auto Omen, Auto Boon (with reroll), Auto Relic, Auto Stats, Auto Event, Auto Encounter/path votes, Auto Attack, Auto Skip, Auto Redeem Codes, and Auto Daily Reward. Auto Return sends the character back to the lobby after a run ends. Lobby shopping (Runekeeper / heirlooms) is left to the player.
-- **Play Mode:** dropdown with `Solo` (default), `Find a party` (matchmaking queue), `Public party`, `Private party`, `Join open party`, and `Join open party (any)`, plus `Party Wait` (seconds the host waits before pressing Set Out). Party flows use the Set Out panel buttons: Raise a party -> Public/Private -> Create Party, Open Parties -> This server/Other servers -> Join, Find a party, Ready Up (the party panel's Ready button, whose label reads "ready up the host sets out once everyone is ready") and Set Out. Matchmaking waits up to 60 s, and party modes fall back to going alone if no party is found.
-- **Gather caves:** Auto Gather (on) collects cave nodes (Forage first, then Secrets, then Veins), teleports to hidden nodes so their prompts reveal, times the vein ring `Hit` input from the ring's hit colour (20 ms watcher), stops at `Gather Limit` or `Leave Danger` disturbance (or lantern low), and leaves through `CaveMouth` / leave prompt / leave button. `Path Pick` (`Smart` default, `Gather first`, `Fight road`, `Boss rush`, `First`) controls the path vote; `Smart` prefers event/encounter/gather roads, then fights, strongholds and bosses last.
-- **Combat:** Auto Attack picks the best usable attack for the fight (cheapest lethal skill first, strongest hits on bosses and strong foes, mana-aware otherwise; `Attack Skill` can force a class attack, falling back to Auto when unusable), skips covered/ducking foes and retries another foe when the server refuses a target; hidden foe cards (the Twins bosses keep their FoeOrder cards invisible while the fight still runs) are still targeted through the living `Workspace.Enemies` model's `Order`. Auto Guard, Auto Heal, Auto Buff and Auto Potion are on by default; buffs, utility potions, Guard and Heal are skipped when the chosen attack finishes the fight, and buffs/utility potions run once per fight on strong foes.
-- **Run:** Auto Boon and Auto Relic by rarity; `Reroll if below` (`Off`, `Rare+`, `Epic+` default, `Legendary+`, `Mythic`) uses the boon draft's Reroll button (including the game's keep-one-card reroll step) when the best card is below the chosen rarity; Auto Stats (spends points without opening the menu; multi-select `Stat Pick` for Strength/Dexterity/Constitution/Intelligence/Faith, empty = class stats), Auto Station, Auto Turf, Auto Encounter/path votes, Auto Event (`Smart` scores the event's real outcomes, or `First`), Auto Omen (`Best boon` / `First`), and Auto Interact / Auto Lift / Auto Elder prompt toggles. Interaction prompts call the game's `InteractRequest` remote directly (`Interact` / `Interact ... 'Cut'` for `CutPrompt`), since the executor's `fireproximityprompt` does nothing server-side here.
-- **Camp and shop:** Auto Equip (`Equip Pick`: `Best gear`), Auto Craft (Craft Limit; only recipes whose row status is `READY` - materials, pattern and level met), Auto Trader (Gold Limit; buys wares from the camp merchant's `GridHolder` cells only while the price fits both the limit and the player's own gold). All on by default.
-- **Per-class memory:** each class (Warrior, Wizard, Priest, ...) remembers its own `Stat Pick` and `Attack Skill`, and the attack list follows the current class.
-- **Utility:** Auto Skip Cutscene, Auto Return (on by default), Auto Redeem Codes (`8KLIKES`, `5KLIKES`, `RELEASE`, `12KLIKES`, `HOTFIX1`, `SMALLFIX`), Auto Daily Reward, Auto Reinject and saved settings.
-- **Status box:** two lines: last action, and HP percent with battle state.
-- Only the `Grimwilds` and `Settings` tabs are shown on this game.
+- **Combat:** automatic attacks, target priority, guard, healing, buffs, and potion use.
+- **Run choices:** boons and rerolls, relics, stats, omens, events, route votes, and encounter picks.
+- **Run loop:** play or join a party, ready at camp, skip cutscenes, return to the hub, redeem codes, and claim daily rewards.
+- **Gathering:** collect forage, veins, crates, barrels, chests, and stronghold loot; solve the vein timing prompt; leave through the available exit.
+- **Challenges:** route through the obstacle course and fire the cannon at goblins.
+- **Camp:** fish, sell when a vendor offers a price, wrestle, keep a gold reserve, claim bounties, equip gear, craft, trade, and sell gear.
+- **Class settings:** choose attack skills and stat priorities separately for each class.
+- **ESP and status:** display enemies, players, loot state, health, and the current action.
+- **Touch support:** touchscreen menu controls and a smaller ESP workload on mobile.
+
+All Grimwilds automation toggles start **off** for a fresh install. Enable only the features you want. Dropdowns and limits keep their normal starting values. Settings are saved when the executor supports files.
