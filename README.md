@@ -7,8 +7,8 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/fraudulentcharge/vir-
 ## Supported games
 
 - [Fear and Demons](gameslist/fear-and-demons.md)
-- [Eldforge](gameslist/eldforge.md)
 - [Grimwilds](gameslist/grimwilds.md)
+- [BlightFall](gameslist/blightfall.md)
 
 Place IDs and per-game notes are kept in [`gameslist.md`](gameslist.md).
 
