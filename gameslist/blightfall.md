@@ -28,8 +28,10 @@
 - Legit Speed
 - Auto Lockpick
 - Auto Cook
-- Auto Loot / Loot Speed
+- Auto Loot / Loot Speed / Loot Rarity
+- Insta Pick Up All
 - Auto Loot Chests
+- Auto Sell / Sell Rarity / Search Items / Sell Items
 - Auto Equip
 - Auto Stat Points / Stat Pick
 - Go Back to Last Pos
