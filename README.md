@@ -9,6 +9,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/fraudulentcharge/vir-
 - [Fear and Demons](gameslist/fear-and-demons.md)
 - [Grimwilds](gameslist/grimwilds.md)
 - [BlightFall](gameslist/blightfall.md)
+- [Adopt Me!](gameslist/adopt-me.md)
 
 Place IDs and per-game notes are kept in [`gameslist.md`](gameslist.md).
 
